@@ -3,3 +3,171 @@
     margin: 0;
     padding: 0;
 }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    
+}
+
+footer, header {
+    background-color: #1F2937;
+    color: white;
+    display: flex;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 24px;
+}
+
+.title {
+    font-size: 24px;
+    color: #F9FAF8;
+}
+
+.nav-list {
+    list-style-type: none;
+    display: flex;
+    gap: 20px;
+}
+
+ul a {
+    text-decoration: none;
+    color: white;
+}
+
+/* HERO SECTION */
+
+.hero {
+    background-color: #1F2937;
+    display: flex;
+    padding: 50px;
+    justify-content: center;
+    /* debug */
+    /* border-style: solid;
+    border-color: green; */
+}
+
+.hero-content, .hero-image {
+    width: 50vw;
+    height: 350px;
+    padding: 20px;
+        /* debug */
+    /* border-style: solid;
+    border-color: green; */
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.hero-text {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900px;
+}
+
+.hero-subtext {
+    font-size: 18px;
+    color:#E5E7EB;
+}
+
+.hero-content button {
+    background-color: #3882F6;
+    padding: 8px 20px;
+    color: white;
+    border-radius: 6px;
+    font-size: 14px;
+    box-shadow: none;
+    border: none;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* RANDOM INFO SECTION */
+
+.random-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 34px;
+    padding-bottom: 70px;
+    /* debug */
+    /* border-style: solid;
+    border-color: green; */
+}
+
+.random-info-title {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.random-info-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+        /* debug */
+    /* border-style: solid;
+    border-color: green; */
+}
+
+.ri-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    flex: 1 1 300px;
+    /* debug */
+    /* border-style: solid;
+    border-color: yellow; */
+}
+
+.ri-img-container {
+    width: 250px;
+    height: 250px;
+    border-style: solid;
+    border-color: #3882F6;
+    border-radius:8px;
+}
+
+.ri-img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.ri-card p {
+    padding: 10px;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* QUOTE SECTION */
+
+
+
+/* footer {
+    text-align: center;
+} */
+
+.hero {
+   background-color: #1F2937; 
+}
+
